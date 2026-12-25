@@ -1,0 +1,37 @@
+{
+  "after": {
+    "alpha.txt": {
+      "bytes": 11,
+      "sha256": "036cffdd1fa1467def1fbc1314d1f741e7d1b1533a483874c1a32448140b7834",
+      "text": "first part\n"
+    },
+    "inputs.txt": {
+      "bytes": 19,
+      "sha256": "5f7593845081b19f501f7889c6edf1a8dcdd4e8a416cbe1d4ea601c950f9087b",
+      "text": "alpha.txt\nbeta.txt\n"
+    },
+    "staging": {
+      "type": "directory"
+    },
+    "staging/alpha.txt": {
+      "bytes": 11,
+      "sha256": "036cffdd1fa1467def1fbc1314d1f741e7d1b1533a483874c1a32448140b7834",
+      "text": "first part\n"
+    }
+  },
+  "before": {
+    "alpha.txt": {
+      "bytes": 11,
+      "sha256": "036cffdd1fa1467def1fbc1314d1f741e7d1b1533a483874c1a32448140b7834",
+      "text": "first part\n"
+    },
+    "inputs.txt": {
+      "bytes": 19,
+      "sha256": "5f7593845081b19f501f7889c6edf1a8dcdd4e8a416cbe1d4ea601c950f9087b",
+      "text": "alpha.txt\nbeta.txt\n"
+    }
+  },
+  "exit_code": 3,
+  "stderr": "FileNotFoundError: [Errno 2] No such file or directory: 'beta.txt'\n",
+  "stdout": "copied: alpha.txt\n"
+}

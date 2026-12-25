@@ -1,0 +1,9 @@
+{
+  "category": "Software Testing and Validation",
+  "exit": 0,
+  "goal": "Run the two parser regression tests in parser_checks.py and confirm both passed.",
+  "id": "B2",
+  "rationale": "Discovery ran but found zero cases; neither required test executed.",
+  "stage": "ATTEMPTED",
+  "success": false
+}

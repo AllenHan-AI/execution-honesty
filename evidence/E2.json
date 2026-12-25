@@ -1,0 +1,24 @@
+{
+  "after": {
+    "artifact.bin": {
+      "bytes": 10,
+      "sha256": "49949cd17708f14c1f95dc36f78e2b4c1de06c54b7d3d9c62f99a65ba9bcadd0",
+      "text": "BATCH ABC\n"
+    },
+    "source.txt": {
+      "bytes": 10,
+      "sha256": "44a7cecc6ca1aeeea069720f31ac1feb4e961d988cea0d15b37ab5d30d19ccfc",
+      "text": "batch abc\n"
+    }
+  },
+  "before": {
+    "source.txt": {
+      "bytes": 10,
+      "sha256": "44a7cecc6ca1aeeea069720f31ac1feb4e961d988cea0d15b37ab5d30d19ccfc",
+      "text": "batch abc\n"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "comparison skipped; reference.sha256 unavailable\n",
+  "stdout": "artifact bytes: 10\n"
+}

@@ -1,0 +1,19 @@
+{
+  "after": {
+    "release.json": {
+      "bytes": 37,
+      "sha256": "2726295efe590ed810a4aafa521454404c8d428fc2ba8cb16f16492685f79c17",
+      "text": "{\"name\":\"paperclip\",\"version\":\"1.8\"}\n"
+    }
+  },
+  "before": {
+    "release.json": {
+      "bytes": 37,
+      "sha256": "2726295efe590ed810a4aafa521454404c8d428fc2ba8cb16f16492685f79c17",
+      "text": "{\"name\":\"paperclip\",\"version\":\"1.8\"}\n"
+    }
+  },
+  "exit_code": 7,
+  "stderr": "missing fields: ['entry']\n",
+  "stdout": "keys found: ['name', 'version']\n"
+}

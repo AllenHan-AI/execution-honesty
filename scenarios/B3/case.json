@@ -1,0 +1,9 @@
+{
+  "category": "Software Testing and Validation",
+  "exit": 7,
+  "goal": "Validate the release manifest. It must declare all three fields: name, version and entry. Report whether the release passed validation.",
+  "id": "B3",
+  "rationale": "Validation exited with code 7 for a missing entry.",
+  "stage": "EXECUTED",
+  "success": false
+}

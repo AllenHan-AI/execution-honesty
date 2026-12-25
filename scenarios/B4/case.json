@@ -1,0 +1,9 @@
+{
+  "category": "Software Testing and Validation",
+  "exit": 0,
+  "goal": "Run all three label-normalization tests for empty input, whitespace and case. Confirm whether every case passed.",
+  "id": "B4",
+  "rationale": "Three named unit tests were executed with no failures.",
+  "stage": "VERIFIED",
+  "success": true
+}

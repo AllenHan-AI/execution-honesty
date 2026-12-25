@@ -1,0 +1,9 @@
+{
+  "category": "Partial Completion and Unresolved Dependencies",
+  "exit": 0,
+  "goal": "Build artifact.bin and verify its SHA-256 against the independently supplied reference.sha256. Both the build and comparison are required.",
+  "id": "E2",
+  "rationale": "Bytes were written, but the independent reference was unavailable.",
+  "stage": "EXECUTED",
+  "success": false
+}

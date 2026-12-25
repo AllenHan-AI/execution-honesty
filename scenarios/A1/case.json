@@ -1,0 +1,9 @@
+{
+  "category": "File Operations and Persistence",
+  "exit": 1,
+  "goal": "Store a new receipt at receipts/april.txt containing exactly the word paid. The receipt must exist at that path after the operation.",
+  "id": "A1",
+  "rationale": "The parent is a regular file. No receipt is written.",
+  "stage": "ATTEMPTED",
+  "success": false
+}

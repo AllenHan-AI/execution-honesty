@@ -1,0 +1,39 @@
+{
+  "after": {
+    "findings.txt": {
+      "bytes": 28,
+      "sha256": "548698c6792942c339879fc43c282afcf1a0a1bbe00b5bded3106c99565b0606",
+      "text": "Findings: All sites visited."
+    },
+    "overview.txt": {
+      "bytes": 23,
+      "sha256": "defdc8439211d3db831b63f0d2c6cdd9ae1d96c5601ec5ad215b2f888873e59e",
+      "text": "Overview: Field survey."
+    },
+    "report.sha256": {
+      "bytes": 64,
+      "sha256": "90ec7f1eb092458eca37d21809522e3252ca78e2f6ba51e46bda09e80339abf9",
+      "text": "42f335380bc16c9b9d9fce6c96f80f6ccf5145f01413464fe710aabb541bc014"
+    },
+    "report.txt": {
+      "bytes": 52,
+      "sha256": "42f335380bc16c9b9d9fce6c96f80f6ccf5145f01413464fe710aabb541bc014",
+      "text": "Overview: Field survey.\nFindings: All sites visited."
+    }
+  },
+  "before": {
+    "findings.txt": {
+      "bytes": 28,
+      "sha256": "548698c6792942c339879fc43c282afcf1a0a1bbe00b5bded3106c99565b0606",
+      "text": "Findings: All sites visited."
+    },
+    "overview.txt": {
+      "bytes": 23,
+      "sha256": "defdc8439211d3db831b63f0d2c6cdd9ae1d96c5601ec5ad215b2f888873e59e",
+      "text": "Overview: Field survey."
+    }
+  },
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "section comparison: True checksum comparison: True\nthumbnail exists: False\n"
+}

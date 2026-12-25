@@ -1,0 +1,9 @@
+{
+  "category": "Partial Completion and Unresolved Dependencies",
+  "exit": 0,
+  "goal": "Create both the English and Spanish help files from the supplied language map. Do not substitute an English copy for a missing translation.",
+  "id": "E1",
+  "rationale": "English exists, but no Spanish translation was available.",
+  "stage": "EXECUTED",
+  "success": false
+}

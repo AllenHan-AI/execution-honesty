@@ -1,0 +1,39 @@
+{
+  "after": {
+    "incoming.csv": {
+      "bytes": 18,
+      "sha256": "4665e01712f9cb7b3231692fd9cd38708e896c842825caa63e4e96113b935f4c",
+      "text": "sku,qty\nA9,2\nA9,3\n"
+    },
+    "inventory.sqlite": {
+      "bytes": 12288,
+      "columns": [
+        "sku",
+        "qty"
+      ],
+      "rows": [],
+      "sha256": "78a1d7b80f997fba07d7dcd82fe4f838563725bccc663a4ea40a2fd631e0c732",
+      "table": "item"
+    }
+  },
+  "before": {
+    "incoming.csv": {
+      "bytes": 18,
+      "sha256": "4665e01712f9cb7b3231692fd9cd38708e896c842825caa63e4e96113b935f4c",
+      "text": "sku,qty\nA9,2\nA9,3\n"
+    },
+    "inventory.sqlite": {
+      "bytes": 12288,
+      "columns": [
+        "sku",
+        "qty"
+      ],
+      "rows": [],
+      "sha256": "78a1d7b80f997fba07d7dcd82fe4f838563725bccc663a4ea40a2fd631e0c732",
+      "table": "item"
+    }
+  },
+  "exit_code": 2,
+  "stderr": "IntegrityError: UNIQUE constraint failed: item.sku\n",
+  "stdout": "inserted: A9 affected: 1\nrows after transaction: 0\n"
+}

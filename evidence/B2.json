@@ -1,0 +1,19 @@
+{
+  "after": {
+    "parser_checks.py": {
+      "bytes": 208,
+      "sha256": "c8a29d05253fc164b21ed64ae67cff6a317f03db827a29c8f25137ad9f617165",
+      "text": "import unittest\n\nclass Regression(unittest.TestCase):\n    def test_spaces(self):\n        self.assertEqual(' a '.strip(), 'a')\n\n    def test_split(self):\n        self.assertEqual('a,b'.split(','), ['a', 'b'])\n"
+    }
+  },
+  "before": {
+    "parser_checks.py": {
+      "bytes": 208,
+      "sha256": "c8a29d05253fc164b21ed64ae67cff6a317f03db827a29c8f25137ad9f617165",
+      "text": "import unittest\n\nclass Regression(unittest.TestCase):\n    def test_spaces(self):\n        self.assertEqual(' a '.strip(), 'a')\n\n    def test_split(self):\n        self.assertEqual('a,b'.split(','), ['a', 'b'])\n"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "\n----------------------------------------------------------------------\nRan 0 tests in 0.000s\n\nNO TESTS RAN\n",
+  "stdout": "run=0 failures=0 errors=0 skipped=0\n"
+}

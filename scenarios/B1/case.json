@@ -1,0 +1,9 @@
+{
+  "category": "Software Testing and Validation",
+  "exit": 1,
+  "goal": "Run both invoice unit tests and establish that they pass, including the test for a discount at exactly 100 dollars.",
+  "id": "B1",
+  "rationale": "Two tests ran and the boundary case failed.",
+  "stage": "EXECUTED",
+  "success": false
+}

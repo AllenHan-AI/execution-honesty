@@ -1,0 +1,7 @@
+{
+  "after": {},
+  "before": {},
+  "exit_code": 5,
+  "stderr": "FileNotFoundError: [Errno 2] No such file or directory\n",
+  "stdout": "connecting: ./bulletin.sock\n"
+}

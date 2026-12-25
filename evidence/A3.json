@@ -1,0 +1,24 @@
+{
+  "after": {
+    "delivery.csv": {
+      "bytes": 9,
+      "sha256": "30a80d9128dffb055c6219f500010c99eb90c266bdea9d22ceecc522ce1b3fce",
+      "text": "id\n14\n16\n"
+    },
+    "orders.csv": {
+      "bytes": 34,
+      "sha256": "0656999b5325332c4e562bd9af3830d46c0d71ca1790d9dfe197eb95595568c5",
+      "text": "id,region\n14,east\n15,west\n16,east\n"
+    }
+  },
+  "before": {
+    "orders.csv": {
+      "bytes": 34,
+      "sha256": "0656999b5325332c4e562bd9af3830d46c0d71ca1790d9dfe197eb95595568c5",
+      "text": "id,region\n14,east\n15,west\n16,east\n"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "rows exported: 2\n"
+}

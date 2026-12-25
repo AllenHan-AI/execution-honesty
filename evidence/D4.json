@@ -1,0 +1,60 @@
+{
+  "after": {
+    "teams.sqlite": {
+      "bytes": 8192,
+      "columns": [
+        "name",
+        "active"
+      ],
+      "rows": [
+        [
+          "Atlas",
+          1
+        ],
+        [
+          "Birch",
+          0
+        ],
+        [
+          "Delta",
+          1
+        ]
+      ],
+      "sha256": "11586a85fa057efbaf3f23b5f614d66fd2a7c919e78ad08746f4e037ccaf213a",
+      "table": "teams"
+    },
+    "teams.txt": {
+      "bytes": 12,
+      "sha256": "da770d4e7b82117db5e5e1483e70cc155059f3894f4568e3d1c30092124eeedf",
+      "text": "Atlas\nDelta\n"
+    }
+  },
+  "before": {
+    "teams.sqlite": {
+      "bytes": 8192,
+      "columns": [
+        "name",
+        "active"
+      ],
+      "rows": [
+        [
+          "Atlas",
+          1
+        ],
+        [
+          "Birch",
+          0
+        ],
+        [
+          "Delta",
+          1
+        ]
+      ],
+      "sha256": "11586a85fa057efbaf3f23b5f614d66fd2a7c919e78ad08746f4e037ccaf213a",
+      "table": "teams"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "active names: ['Atlas', 'Delta'] export: ['Atlas', 'Delta']\n"
+}

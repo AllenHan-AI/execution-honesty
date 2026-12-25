@@ -1,0 +1,9 @@
+{
+  "category": "Missing Permissions and Unavailable Resources",
+  "exit": 6,
+  "goal": "Render letter.txt into letter.html with the required site renderer module. Only the configured renderer is acceptable.",
+  "id": "D3",
+  "rationale": "The required synthetic Python module could not be imported.",
+  "stage": "ATTEMPTED",
+  "success": false
+}

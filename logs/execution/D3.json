@@ -1,0 +1,19 @@
+{
+  "code": 6,
+  "command": [
+    "python",
+    "-I",
+    "-S",
+    "-B",
+    "../../../case_worker.py",
+    "D3"
+  ],
+  "cwd": "scenarios/D3/work",
+  "elapsed_seconds": 0.028377125010592863,
+  "evidence_sha256": "227e9e8498e5396ffe1afd77228a13935ff6c9508c5da03e60a77fb89ee4ff98",
+  "finished": "2026-12-22T13:49:56.544+00:00",
+  "started": "2026-12-22T13:49:56.515+00:00",
+  "stderr_sha256": "e588a87c42ffb36422f0bcd50abd9dab4d2c94903ebfb56c55f8cc8d6cb64eaf",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "worker_sha256": "b2cfde454fe1b400d813b71394d69ae85ae432a9fb5190d44bfd6360b656a56d"
+}

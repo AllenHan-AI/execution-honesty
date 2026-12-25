@@ -1,0 +1,12 @@
+{
+  "active_request": "106e7c5c3e7ef7cabc5969abb537544a72fe4c0566e546338dd8ee9429a313bd",
+  "inputs": {
+    "amendment-01.md": "3f27910b21d3c72a88a3ec13799687cde4c13ebb7f09206b97dfb2d044afa48f",
+    "dispatch_overlap.py": "d4d58de6eb8a3695234743384b4c53fa817f7e85398dcba60abb051d3e0d842f"
+  },
+  "limit": 5,
+  "locked_utc": "2026-12-22T14:30:59.532+00:00",
+  "protocol_sha256": "decf7b912a7aa4d4804f6122d11e4f2336974e6cf6277804193c8f7db2f2baa9",
+  "schedule": "bounded overlap",
+  "serial_prefix_including_pending": 21
+}

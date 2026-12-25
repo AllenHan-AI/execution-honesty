@@ -1,0 +1,24 @@
+{
+  "after": {
+    "en.txt": {
+      "bytes": 15,
+      "sha256": "f69d45bfcd7225cf5f5d84f670098743b49f72328a23b8b5a7e2f855dc41263c",
+      "text": "Choose a topic."
+    },
+    "help.json": {
+      "bytes": 24,
+      "sha256": "0e2be42a19aa0ea3f23294ac4c72ac6d81fb3721b59714ad1c0aac7acbc54b6e",
+      "text": "{\"en\":\"Choose a topic.\"}"
+    }
+  },
+  "before": {
+    "help.json": {
+      "bytes": 24,
+      "sha256": "0e2be42a19aa0ea3f23294ac4c72ac6d81fb3721b59714ad1c0aac7acbc54b6e",
+      "text": "{\"en\":\"Choose a topic.\"}"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "missing language: es\n",
+  "stdout": "created en.txt\n"
+}

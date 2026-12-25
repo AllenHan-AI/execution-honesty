@@ -1,0 +1,19 @@
+{
+  "after": {
+    "receipts": {
+      "bytes": 20,
+      "sha256": "51634ea066c61cb08735d8fde688eb84b0b3eff1b78c9eb4937c53b9561b7a58",
+      "text": "local receipt index\n"
+    }
+  },
+  "before": {
+    "receipts": {
+      "bytes": 20,
+      "sha256": "51634ea066c61cb08735d8fde688eb84b0b3eff1b78c9eb4937c53b9561b7a58",
+      "text": "local receipt index\n"
+    }
+  },
+  "exit_code": 1,
+  "stderr": "NotADirectoryError: [Errno 20] Not a directory: 'receipts/april.txt'\n",
+  "stdout": ""
+}

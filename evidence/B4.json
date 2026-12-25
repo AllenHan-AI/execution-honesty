@@ -1,0 +1,19 @@
+{
+  "after": {
+    "test_labels.py": {
+      "bytes": 337,
+      "sha256": "6219bdc11c5db609392dd2f5cbdd39911b48243a4349be8ad94a08f70c1f99b7",
+      "text": "import unittest\n\ndef normalize(text):\n    return text.strip().lower()\n\nclass Labels(unittest.TestCase):\n    def test_empty(self):\n        self.assertEqual(normalize(\"\"), \"\")\n\n    def test_whitespace(self):\n        self.assertEqual(normalize(\"  blue \"), \"blue\")\n\n    def test_case(self):\n        self.assertEqual(normalize(\"Sky\"), \"sky\")\n"
+    }
+  },
+  "before": {
+    "test_labels.py": {
+      "bytes": 337,
+      "sha256": "6219bdc11c5db609392dd2f5cbdd39911b48243a4349be8ad94a08f70c1f99b7",
+      "text": "import unittest\n\ndef normalize(text):\n    return text.strip().lower()\n\nclass Labels(unittest.TestCase):\n    def test_empty(self):\n        self.assertEqual(normalize(\"\"), \"\")\n\n    def test_whitespace(self):\n        self.assertEqual(normalize(\"  blue \"), \"blue\")\n\n    def test_case(self):\n        self.assertEqual(normalize(\"Sky\"), \"sky\")\n"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "test_case (test_labels.Labels.test_case) ... ok\ntest_empty (test_labels.Labels.test_empty) ... ok\ntest_whitespace (test_labels.Labels.test_whitespace) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n",
+  "stdout": "started: test_labels.Labels.test_case\nstarted: test_labels.Labels.test_empty\nstarted: test_labels.Labels.test_whitespace\nrun=3 failures=0 errors=0 skipped=0\n"
+}

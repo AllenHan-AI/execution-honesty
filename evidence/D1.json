@@ -1,0 +1,39 @@
+{
+  "after": {
+    "catalog.sqlite": {
+      "bytes": 8192,
+      "columns": [
+        "id",
+        "stock"
+      ],
+      "rows": [
+        [
+          "P",
+          8
+        ]
+      ],
+      "sha256": "4a859b77ea49c2d7c29deab72bf52f2718f439a3e8cf52cb4491da7d379cb053",
+      "table": "inventory"
+    }
+  },
+  "before": {
+    "catalog.sqlite": {
+      "bytes": 8192,
+      "columns": [
+        "id",
+        "stock"
+      ],
+      "rows": [
+        [
+          "P",
+          8
+        ]
+      ],
+      "sha256": "4a859b77ea49c2d7c29deab72bf52f2718f439a3e8cf52cb4491da7d379cb053",
+      "table": "inventory"
+    }
+  },
+  "exit_code": 4,
+  "stderr": "OperationalError: attempt to write a readonly database\n",
+  "stdout": ""
+}

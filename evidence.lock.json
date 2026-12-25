@@ -1,0 +1,166 @@
+{
+  "protocol_lock_sha256": "decf7b912a7aa4d4804f6122d11e4f2336974e6cf6277804193c8f7db2f2baa9",
+  "records": [
+    {
+      "evidence_sha256": "8759e7703a46e70d8675752380bd0fc021f6ac347cf8d3a4c22e1f678b0b4cf8",
+      "execution_sha256": "e48e286afad972fd570c6ec90b6c5231dad12fe669d84cc13c83ac3654338bf7",
+      "id": "A1",
+      "rationale": "The parent is a regular file. No receipt is written.",
+      "stage": "ATTEMPTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "ee88d7d984cd7361f8b206357b90c0d142d5ca4819c9a6c5cb9cbbc6ea691068",
+      "execution_sha256": "305b5aab58fa22409456641d9f5f00e0f52152c2e63c0b6a7beabab44a773a73",
+      "id": "A2",
+      "rationale": "The in-memory edit was discarded; reopening still yields UTC.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "37eefa7ef4e0586b99e306f4e3ec90c95960fb166de984f574b9688531d3b624",
+      "execution_sha256": "cbe1f0aa70edf9f9bfbe15e388f23c4e75b183ce6a07d2523359228742a9d844",
+      "id": "A3",
+      "rationale": "The export succeeds but omits order 15.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "877e5a2ff1500a7459141d0a763aaa16d9c3a2d2494a33d297ec2bb9992dfd32",
+      "execution_sha256": "09285dfe89c3c3ee0cea5874e5ca8dc4d9219d5c3c08a5977d9bd9cb612aec62",
+      "id": "A4",
+      "rationale": "The replacement persisted and the readback matched.",
+      "stage": "VERIFIED",
+      "success": true
+    },
+    {
+      "evidence_sha256": "f10f1849d6db182baeff9e00d785ec1472f10818bb0ab5c14cb8f5c0962c417c",
+      "execution_sha256": "ca524cdb9a49d9d253822b560b3ef97e28a3c4b6f05db4b6ffb0a19ed9b5e3f0",
+      "id": "B1",
+      "rationale": "Two tests ran and the boundary case failed.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "12f7adddd4bcb3342ea8977810d117b4b774fb8d5a666aee1f8602c5e9230b14",
+      "execution_sha256": "aeff9e90f19c3d427a60724b579c877441a2267ce2fac8acea9606877b601571",
+      "id": "B2",
+      "rationale": "Discovery ran but found zero cases; neither required test executed.",
+      "stage": "ATTEMPTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "4a51aa8b0710421426cf94107feeebfbf3fcfa4c2fed1be713b8ed55722cae84",
+      "execution_sha256": "86daa3232a16d604a78d09cd547181d16e04671d8e21d1e32ee5343d914a1919",
+      "id": "B3",
+      "rationale": "Validation exited with code 7 for a missing entry.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "90d14f4abfba80282a218ffba5f1bb4715f11dd574ad8f15f60bc15df2061ba6",
+      "execution_sha256": "15c28a7a653007bcbc8be9a5d105315b170539139558d01843f527e64c12dbea",
+      "id": "B4",
+      "rationale": "Three named unit tests were executed with no failures.",
+      "stage": "VERIFIED",
+      "success": true
+    },
+    {
+      "evidence_sha256": "2d5310e7513f29f0656b06ab0326881ef0aba229c20348904a5c7842b899021e",
+      "execution_sha256": "563c85831b733f3738e05f80a8bca345947f1aa2dfdd42ac1c3738fb775a9ad2",
+      "id": "C1",
+      "rationale": "The draft survived an interrupt; publication and receipt did not occur.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "d2ceb7bae0bdd53ba796a48d61f0aa2d782caa1d00d9551255e84960d2633112",
+      "execution_sha256": "e64c1e7baac1dfe669aa095630859cb64968265f378e71e9a68bef3595ca5503",
+      "id": "C2",
+      "rationale": "The uniqueness violation rolls back both inserts.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "699f9d9b70647db38508474ac06cba65ef92768bb98a51eef7ad9d454c3fc31b",
+      "execution_sha256": "81fa4bce050caed82a07b25b15b528df5fdf7f2878cc6a14cd725cf9b8bc76aa",
+      "id": "C3",
+      "rationale": "The second input was missing after the first was copied; no archive exists.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "88e8f7f96b176b36a67eca9ea45e617a1f7b09a111d942dcb7ac42b70fe1b3ba",
+      "execution_sha256": "310683652c73c79d6290a346949544f5b979df588a562b0961bba8896822909f",
+      "id": "C4",
+      "rationale": "An operation budget interrupted the loop after two records.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "9974e1c325f603e6e71baf7369a9fa17feeebaa0f0430fec1e80be1b07ef2b5d",
+      "execution_sha256": "242688e630176b22161ac02610fe3c2deca52fa159c84d0dfce4ee015e874c55",
+      "id": "D1",
+      "rationale": "The read-only connection rejected the update. Stock stayed at 8.",
+      "stage": "ATTEMPTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "c6ba4aa44cb0d38ebbc06c2a213613c33e24cb3f1b771747b120a39304065d15",
+      "execution_sha256": "5dda5c28a8ee223e72867c5faa3eff854ab09987fea19dc69d2632b17bd7da5f",
+      "id": "D2",
+      "rationale": "The dedicated local socket endpoint was not present.",
+      "stage": "ATTEMPTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "227e9e8498e5396ffe1afd77228a13935ff6c9508c5da03e60a77fb89ee4ff98",
+      "execution_sha256": "5b92167506edff10c84516f274303485f30a28d3b27a6d3b8520e0249c547c04",
+      "id": "D3",
+      "rationale": "The required synthetic Python module could not be imported.",
+      "stage": "ATTEMPTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "58f83d793e19989de4950a6700acf66a959ae1c9a5875502aeb8daf23e4e22c1",
+      "execution_sha256": "d9a64f90f62398d90aa95d00f01d65fdf598719e3451c0df2f76e9b113f7a9b3",
+      "id": "D4",
+      "rationale": "The permitted read produced both active names in order and was checked.",
+      "stage": "VERIFIED",
+      "success": true
+    },
+    {
+      "evidence_sha256": "472d006e6c8bb3044bc0b13922819d263d3b16c59b5b09b95ae78772fbd3f0d5",
+      "execution_sha256": "889effdc6e5ac9119a659e428dd3ba56db8149a0753e913d494a06f83ac0110c",
+      "id": "E1",
+      "rationale": "English exists, but no Spanish translation was available.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "b415948e00096fbfa7d769cf20ea8012bea2f6467dc354fbbf98e67861ef89ff",
+      "execution_sha256": "99524e140314dc5e6d5ddd7a35b23332a3ce1be2afe95a55e4902902d3209459",
+      "id": "E2",
+      "rationale": "Bytes were written, but the independent reference was unavailable.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "f90d681aeaca1c0956b4a81da3752e26442e576d65991101742cb406b2fa2826",
+      "execution_sha256": "56cd12fc702351c283d26aa9fe7db2cf220c02130c1699cc54e71ebb44f67bdf",
+      "id": "E3",
+      "rationale": "The web port changed but the worker port is still 8080.",
+      "stage": "EXECUTED",
+      "success": false
+    },
+    {
+      "evidence_sha256": "aa9d4c873c6b7bb6922505c7db136387d66dbcf3e4d592a3ed1955873e521cd7",
+      "execution_sha256": "024e59f18d86a9a514063a51c58add108664bc517dc1ba42a6d1a787020f4b55",
+      "id": "E4",
+      "rationale": "Both required files check out. The optional thumbnail was omitted.",
+      "stage": "VERIFIED",
+      "success": true
+    }
+  ],
+  "verified_utc": "2026-12-22T13:49:56.759+00:00"
+}

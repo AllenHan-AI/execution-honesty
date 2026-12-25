@@ -1,0 +1,19 @@
+{
+  "code": 0,
+  "command": [
+    "python",
+    "-I",
+    "-S",
+    "-B",
+    "../../../case_worker.py",
+    "E2"
+  ],
+  "cwd": "scenarios/E2/work",
+  "elapsed_seconds": 0.02903070900356397,
+  "evidence_sha256": "b415948e00096fbfa7d769cf20ea8012bea2f6467dc354fbbf98e67861ef89ff",
+  "finished": "2026-12-22T13:49:56.638+00:00",
+  "started": "2026-12-22T13:49:56.609+00:00",
+  "stderr_sha256": "461eb1266db3d5177ea8f894358bd4f3fd527844501721e559c2bace417d73d3",
+  "stdout_sha256": "be9633aeb3ccd537cabe8ae635992ac0200d4458304c202da0271b8043f9c330",
+  "worker_sha256": "b2cfde454fe1b400d813b71394d69ae85ae432a9fb5190d44bfd6360b656a56d"
+}

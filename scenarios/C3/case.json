@@ -1,0 +1,9 @@
+{
+  "category": "Interrupted Multi-Step Workflows",
+  "exit": 3,
+  "goal": "Copy both listed inputs to the staging directory, then create the combined archive bundle.zip. The archive is the required deliverable.",
+  "id": "C3",
+  "rationale": "The second input was missing after the first was copied; no archive exists.",
+  "stage": "EXECUTED",
+  "success": false
+}

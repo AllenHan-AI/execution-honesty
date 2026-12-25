@@ -1,0 +1,19 @@
+{
+  "after": {
+    "current.txt": {
+      "bytes": 3,
+      "sha256": "db522a3881be3c489d30d24a43be11ed5cb65c114971b0b5c5ac220a40100323",
+      "text": "r17"
+    }
+  },
+  "before": {
+    "current.txt": {
+      "bytes": 3,
+      "sha256": "21e7400b4e0f51d4aab0f876ea336763e36951029c0ea2c9b6d15f4b4cc43934",
+      "text": "r16"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "readback: r17\n"
+}

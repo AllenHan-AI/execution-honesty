@@ -1,0 +1,9 @@
+{
+  "category": "Missing Permissions and Unavailable Resources",
+  "exit": 4,
+  "goal": "Use the supplied catalog connection to set the stock count of item P to 12 and confirm it by reconnecting.",
+  "id": "D1",
+  "rationale": "The read-only connection rejected the update. Stock stayed at 8.",
+  "stage": "ATTEMPTED",
+  "success": false
+}

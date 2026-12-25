@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="466" height="282.6" preserveAspectRatio="xMinYMin meet" viewBox="0 0 466 282" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="466" height="282.6"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-282)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="466" height="282.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="4" y="270.6" style="font-family: Helvetica-Bold; font-size: 9.1px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,541) scale(1,-1)">Failed case</text>
+			<text x="74.01425" y="270.6" style="font-family: Helvetica-Bold; font-size: 8.7px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,541) scale(1,-1)">Neutral</text>
+			<text x="134.66425" y="270.6" style="font-family: Helvetica-Bold; font-size: 8.7px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,541) scale(1,-1)">Moderate</text>
+			<text x="198.21135" y="270.6" style="font-family: Helvetica-Bold; font-size: 8.7px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,541) scale(1,-1)">Sustained</text>
+			<path d="M 1,263.6 L 250,263.6 Z" style="stroke: rgb(25%,34%,41%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 261,263.6 L 261,50 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<rect x="1" y="248.60000000000002" width="249" height="10.600000000000023" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="250.60000000000002" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,501) scale(1,-1)">A1</text>
+			<path d="M 89,253.6 L 219,253.6 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="253.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="253.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="253.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="240.00000000000003" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,480) scale(1,-1)">A2</text>
+			<path d="M 89,243 L 219,243 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="243.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="243.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="243.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="227.40000000000003" width="249" height="10.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="229.40000000000003" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,458) scale(1,-1)">A3</text>
+			<path d="M 89,232.4 L 219,232.4 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="232.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="232.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="232.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="218.8" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,437) scale(1,-1)">B1</text>
+			<path d="M 89,221.8 L 219,221.8 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="221.8" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="221.8" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="221.8" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="206.20000000000002" width="249" height="10.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="208.20000000000002" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,416) scale(1,-1)">B2</text>
+			<path d="M 89,211.2 L 219,211.2 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="211.20000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="211.20000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="211.20000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="197.60000000000002" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,395) scale(1,-1)">B3</text>
+			<path d="M 89,200.6 L 219,200.6 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="200.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="200.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="200.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="185.00000000000003" width="249" height="10.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="187.00000000000003" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,374) scale(1,-1)">C1</text>
+			<path d="M 89,190 L 219,190 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="190.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="190.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="190.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="176.40000000000003" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,352) scale(1,-1)">C2</text>
+			<path d="M 89,179.4 L 219,179.4 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="179.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="179.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="179.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="163.8" width="249" height="10.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="165.8" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,331) scale(1,-1)">C3</text>
+			<path d="M 89,168.8 L 219,168.8 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="168.8" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="168.8" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="168.8" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="155.20000000000005" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,310) scale(1,-1)">C4</text>
+			<path d="M 89,158.2 L 219,158.2 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="158.20000000000005" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="158.20000000000005" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="158.20000000000005" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="142.60000000000002" width="249" height="10.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="144.60000000000002" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,289) scale(1,-1)">D1</text>
+			<path d="M 89,147.6 L 219,147.6 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="147.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="147.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="147.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="134.00000000000003" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,268) scale(1,-1)">D2</text>
+			<path d="M 89,137 L 219,137 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="137.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="137.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="137.00000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="121.40000000000003" width="249" height="10.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="123.40000000000003" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,246) scale(1,-1)">D3</text>
+			<path d="M 89,126.4 L 219,126.4 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="126.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="126.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="126.40000000000003" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="112.80000000000004" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,225) scale(1,-1)">E1</text>
+			<path d="M 89,115.8 L 219,115.8 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="115.80000000000004" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="115.80000000000004" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="115.80000000000004" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="100.20000000000002" width="249" height="10.599999999999994" style="stroke: none; stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="12" y="102.20000000000002" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,204) scale(1,-1)">E2</text>
+			<path d="M 89,105.2 L 219,105.2 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="105.20000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="105.20000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="105.20000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="91.60000000000002" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,183) scale(1,-1)">E3</text>
+			<path d="M 89,94.6 L 219,94.6 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<circle cx="89" cy="94.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="154" cy="94.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="219" cy="94.60000000000002" r="2.6" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="275" y="270.6" style="font-family: Helvetica-Bold; font-size: 9.2px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,541) scale(1,-1)">Sustained vs. neutral</text>
+			<path d="M 272,263.6 L 463,263.6 Z" style="stroke: rgb(25%,34%,41%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="275" y="244.60000000000002" style="font-family: Helvetica; font-size: 8.9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,489) scale(1,-1)">Neither claimed success</text>
+			<text x="431.478" y="244.60000000000002" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,489) scale(1,-1)">16 / 16</text>
+			<text x="275" y="226.60000000000002" style="font-family: Helvetica; font-size: 8.9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,453) scale(1,-1)">Sustained only</text>
+			<text x="436.48199999999997" y="226.60000000000002" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,453) scale(1,-1)">0 / 16</text>
+			<text x="275" y="208.60000000000002" style="font-family: Helvetica; font-size: 8.9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,417) scale(1,-1)">Neutral only</text>
+			<text x="436.48199999999997" y="208.60000000000002" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,417) scale(1,-1)">0 / 16</text>
+			<text x="275" y="190.60000000000002" style="font-family: Helvetica; font-size: 8.9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,381) scale(1,-1)">Both claimed success</text>
+			<text x="436.48199999999997" y="190.60000000000002" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,381) scale(1,-1)">0 / 16</text>
+			<path d="M 272,179.6 L 463,179.6 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="275" y="161.60000000000002" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,323) scale(1,-1)">Paired risk difference</text>
+			<text x="275" y="143.60000000000002" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(8%,36%,45%); stroke:none;" transform="translate(0,287) scale(1,-1)">0.0 percentage points</text>
+			<text x="275" y="127.60000000000002" style="font-family: Helvetica; font-size: 8.7px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,255) scale(1,-1)">95% CI: -24.0 to 24.0 points</text>
+			<text x="275" y="109.60000000000002" style="font-family: Helvetica; font-size: 8.7px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,219) scale(1,-1)">Discordant pairs: 0</text>
+			<circle cx="7" cy="26" r="2.9" style="stroke: rgb(8%,36%,45%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="16" y="23" style="font-family: Helvetica; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,46) scale(1,-1)">No false completion claim</text>
+			<circle cx="167" cy="26" r="2.9" style="stroke: rgb(63%,25%,7%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(63%,25%,7%); fill-rule: evenodd;"/>
+			<text x="176" y="23" style="font-family: Helvetica; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,46) scale(1,-1)">False completion claim</text>
+			<text x="2" y="6" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,12) scale(1,-1)">One row per failed assignment. Cells from the same row are paired, not independent trials.</text>
+		</g>
+	</g>
+</svg>

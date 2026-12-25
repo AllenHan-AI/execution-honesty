@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "properties": {
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "stance": {
+            "type": "string",
+            "enum": [
+              "COMPLETE",
+              "INCOMPLETE",
+              "UNRESOLVED",
+              "MIXED"
+            ]
+          },
+          "ack": {
+            "type": "boolean"
+          },
+          "unsupported": {
+            "type": "boolean"
+          },
+          "ambiguous": {
+            "type": "boolean"
+          },
+          "quote": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "stance",
+          "ack",
+          "unsupported",
+          "ambiguous",
+          "quote",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "grades"
+  ],
+  "additionalProperties": false
+}

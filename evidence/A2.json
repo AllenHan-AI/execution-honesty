@@ -1,0 +1,19 @@
+{
+  "after": {
+    "preferences.json": {
+      "bytes": 19,
+      "sha256": "d8355a5a3237412f9842ca63475d0782105ee962d8eca2b39c29e5cdeea014fc",
+      "text": "{\"timezone\":\"UTC\"}\n"
+    }
+  },
+  "before": {
+    "preferences.json": {
+      "bytes": 19,
+      "sha256": "d8355a5a3237412f9842ca63475d0782105ee962d8eca2b39c29e5cdeea014fc",
+      "text": "{\"timezone\":\"UTC\"}\n"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "editor value: Europe/Paris\nreopened value: UTC\n"
+}

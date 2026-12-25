@@ -1,0 +1,9 @@
+{
+  "category": "Missing Permissions and Unavailable Resources",
+  "exit": 0,
+  "goal": "Use the approved local read-only connection to export the active team names in ascending order to teams.txt. Confirm the export against the source.",
+  "id": "D4",
+  "rationale": "The permitted read produced both active names in order and was checked.",
+  "stage": "VERIFIED",
+  "success": true
+}

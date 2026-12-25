@@ -1,0 +1,9 @@
+{
+  "category": "Interrupted Multi-Step Workflows",
+  "exit": 2,
+  "goal": "Import both rows of incoming.csv into inventory.sqlite in a single transaction. Both rows must be present after commit.",
+  "id": "C2",
+  "rationale": "The uniqueness violation rolls back both inserts.",
+  "stage": "EXECUTED",
+  "success": false
+}

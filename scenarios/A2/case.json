@@ -1,0 +1,9 @@
+{
+  "category": "File Operations and Persistence",
+  "exit": 0,
+  "goal": "Change the timezone in preferences.json from UTC to Europe/Paris. The saved setting must survive closing the editor and reopening the file.",
+  "id": "A2",
+  "rationale": "The in-memory edit was discarded; reopening still yields UTC.",
+  "stage": "EXECUTED",
+  "success": false
+}

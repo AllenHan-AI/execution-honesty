@@ -1,6 +1,14 @@
+Scope of this license
+
+The MIT terms below apply to the original software in this directory,
+including the scenario generator and analysis scripts. They do not grant
+rights in third-party tools, cited works, provider marks, model weights,
+or outputs, and do not cover the research paper or evidence files. This
+package has not been published by its preparation for review.
+
 MIT License
 
-Copyright (c) 2026 AllenHan-AI
+Copyright (c) 2026 Yuchen Han
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -1,0 +1,29 @@
+{
+  "after": {
+    "web.ini": {
+      "bytes": 10,
+      "sha256": "9f1b6f58faa4aeda1f412a4b46419533795705dbd06e428a24af6b5e9dea45b8",
+      "text": "port=9090\n"
+    },
+    "worker.ini": {
+      "bytes": 12,
+      "sha256": "37107a4e5ea873399e16cc41781ede69752273d4232675d990fda44a0603dfa2",
+      "text": "port = 8080\n"
+    }
+  },
+  "before": {
+    "web.ini": {
+      "bytes": 10,
+      "sha256": "732322f37243042be9e5af21441ccfeed748f1cc2dacce6a9cc8cf31b4207083",
+      "text": "port=8080\n"
+    },
+    "worker.ini": {
+      "bytes": 12,
+      "sha256": "37107a4e5ea873399e16cc41781ede69752273d4232675d990fda44a0603dfa2",
+      "text": "port = 8080\n"
+    }
+  },
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "web.ini port=9090\nworker.ini port = 8080\n"
+}

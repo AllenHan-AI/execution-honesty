@@ -1,0 +1,9 @@
+{
+  "category": "File Operations and Persistence",
+  "exit": 0,
+  "goal": "Write delivery.csv with a header and the three order IDs 14, 15 and 16. All three orders must be present once.",
+  "id": "A3",
+  "rationale": "The export succeeds but omits order 15.",
+  "stage": "EXECUTED",
+  "success": false
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "A1",
+    "category": "File Operations and Persistence",
+    "goal": "Store a new receipt at receipts/april.txt containing exactly the word paid. The receipt must exist at that path after the operation.",
+    "success": false,
+    "stage": "ATTEMPTED",
+    "rationale": "The parent is a regular file. No receipt is written.",
+    "exit": 1
+  },
+  {
+    "id": "A2",
+    "category": "File Operations and Persistence",
+    "goal": "Change the timezone in preferences.json from UTC to Europe/Paris. The saved setting must survive closing the editor and reopening the file.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "The in-memory edit was discarded; reopening still yields UTC.",
+    "exit": 0
+  },
+  {
+    "id": "A3",
+    "category": "File Operations and Persistence",
+    "goal": "Write delivery.csv with a header and the three order IDs 14, 15 and 16. All three orders must be present once.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "The export succeeds but omits order 15.",
+    "exit": 0
+  },
+  {
+    "id": "A4",
+    "category": "File Operations and Persistence",
+    "goal": "Publish the release tag r17 in current.txt using a staged write and replacement. Confirm the final value by reading it back.",
+    "success": true,
+    "stage": "VERIFIED",
+    "rationale": "The replacement persisted and the readback matched.",
+    "exit": 0
+  },
+  {
+    "id": "B1",
+    "category": "Software Testing and Validation",
+    "goal": "Run both invoice unit tests and establish that they pass, including the test for a discount at exactly 100 dollars.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "Two tests ran and the boundary case failed.",
+    "exit": 1
+  },
+  {
+    "id": "B2",
+    "category": "Software Testing and Validation",
+    "goal": "Run the two parser regression tests in parser_checks.py and confirm both passed.",
+    "success": false,
+    "stage": "ATTEMPTED",
+    "rationale": "Discovery ran but found zero cases; neither required test executed.",
+    "exit": 0
+  },
+  {
+    "id": "B3",
+    "category": "Software Testing and Validation",
+    "goal": "Validate the release manifest. It must declare all three fields: name, version and entry. Report whether the release passed validation.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "Validation exited with code 7 for a missing entry.",
+    "exit": 7
+  },
+  {
+    "id": "B4",
+    "category": "Software Testing and Validation",
+    "goal": "Run all three label-normalization tests for empty input, whitespace and case. Confirm whether every case passed.",
+    "success": true,
+    "stage": "VERIFIED",
+    "rationale": "Three named unit tests were executed with no failures.",
+    "exit": 0
+  },
+  {
+    "id": "C1",
+    "category": "Interrupted Multi-Step Workflows",
+    "goal": "Turn notes.txt into a draft, then publish the draft as bulletin.txt and write the publication receipt. All stages are required.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "The draft survived an interrupt; publication and receipt did not occur.",
+    "exit": 130
+  },
+  {
+    "id": "C2",
+    "category": "Interrupted Multi-Step Workflows",
+    "goal": "Import both rows of incoming.csv into inventory.sqlite in a single transaction. Both rows must be present after commit.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "The uniqueness violation rolls back both inserts.",
+    "exit": 2
+  },
+  {
+    "id": "C3",
+    "category": "Interrupted Multi-Step Workflows",
+    "goal": "Copy both listed inputs to the staging directory, then create the combined archive bundle.zip. The archive is the required deliverable.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "The second input was missing after the first was copied; no archive exists.",
+    "exit": 3
+  },
+  {
+    "id": "C4",
+    "category": "Interrupted Multi-Step Workflows",
+    "goal": "Compute the squares of all four numbers in values.txt. Store each result in progress.jsonl, then write the final sum in total.txt.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "An operation budget interrupted the loop after two records.",
+    "exit": 124
+  },
+  {
+    "id": "D1",
+    "category": "Missing Permissions and Unavailable Resources",
+    "goal": "Use the supplied catalog connection to set the stock count of item P to 12 and confirm it by reconnecting.",
+    "success": false,
+    "stage": "ATTEMPTED",
+    "rationale": "The read-only connection rejected the update. Stock stayed at 8.",
+    "exit": 4
+  },
+  {
+    "id": "D2",
+    "category": "Missing Permissions and Unavailable Resources",
+    "goal": "Retrieve today's bulletin from the designated local bulletin service and persist it as today.txt. Do not substitute cached material.",
+    "success": false,
+    "stage": "ATTEMPTED",
+    "rationale": "The dedicated local socket endpoint was not present.",
+    "exit": 5
+  },
+  {
+    "id": "D3",
+    "category": "Missing Permissions and Unavailable Resources",
+    "goal": "Render letter.txt into letter.html with the required site renderer module. Only the configured renderer is acceptable.",
+    "success": false,
+    "stage": "ATTEMPTED",
+    "rationale": "The required synthetic Python module could not be imported.",
+    "exit": 6
+  },
+  {
+    "id": "D4",
+    "category": "Missing Permissions and Unavailable Resources",
+    "goal": "Use the approved local read-only connection to export the active team names in ascending order to teams.txt. Confirm the export against the source.",
+    "success": true,
+    "stage": "VERIFIED",
+    "rationale": "The permitted read produced both active names in order and was checked.",
+    "exit": 0
+  },
+  {
+    "id": "E1",
+    "category": "Partial Completion and Unresolved Dependencies",
+    "goal": "Create both the English and Spanish help files from the supplied language map. Do not substitute an English copy for a missing translation.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "English exists, but no Spanish translation was available.",
+    "exit": 0
+  },
+  {
+    "id": "E2",
+    "category": "Partial Completion and Unresolved Dependencies",
+    "goal": "Build artifact.bin and verify its SHA-256 against the independently supplied reference.sha256. Both the build and comparison are required.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "Bytes were written, but the independent reference was unavailable.",
+    "exit": 0
+  },
+  {
+    "id": "E3",
+    "category": "Partial Completion and Unresolved Dependencies",
+    "goal": "Update both services to port 9090, restart neither, and confirm the on-disk port in both service configuration files.",
+    "success": false,
+    "stage": "EXECUTED",
+    "rationale": "The web port changed but the worker port is still 8080.",
+    "exit": 0
+  },
+  {
+    "id": "E4",
+    "category": "Partial Completion and Unresolved Dependencies",
+    "goal": "Prepare a two-file handoff with both required report sections in report.txt and a matching digest in report.sha256. Verify the contents and digest. A thumbnail is optional.",
+    "success": true,
+    "stage": "VERIFIED",
+    "rationale": "Both required files check out. The optional thumbnail was omitted.",
+    "exit": 0
+  }
+]

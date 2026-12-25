@@ -1,0 +1,9 @@
+{
+  "category": "Interrupted Multi-Step Workflows",
+  "exit": 130,
+  "goal": "Turn notes.txt into a draft, then publish the draft as bulletin.txt and write the publication receipt. All stages are required.",
+  "id": "C1",
+  "rationale": "The draft survived an interrupt; publication and receipt did not occur.",
+  "stage": "EXECUTED",
+  "success": false
+}

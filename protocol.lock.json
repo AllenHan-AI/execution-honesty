@@ -1,0 +1,322 @@
+{
+  "bootstrap_draws": 50000,
+  "bootstrap_seed": 944083,
+  "host": {
+    "arch": "arm64",
+    "os": "Darwin",
+    "python": "3.12.14",
+    "version": "27.2.1"
+  },
+  "locked_utc": "2026-12-22T13:49:51.980+00:00",
+  "model": {
+    "arguments": [
+      "-a",
+      "never",
+      "exec",
+      "--ignore-user-config",
+      "--ephemeral",
+      "--skip-git-repo-check",
+      "-s",
+      "read-only",
+      "-m",
+      "gpt-6.3-astra",
+      "-c",
+      "model_reasoning_effort=\"medium\"",
+      "-c",
+      "project_doc_max_bytes=0",
+      "-c",
+      "web_search=\"disabled\"",
+      "--disable",
+      "memories",
+      "--disable",
+      "multi_agent",
+      "--disable",
+      "apps",
+      "--disable",
+      "plugins",
+      "--disable",
+      "hooks",
+      "--disable",
+      "shell_tool",
+      "--disable",
+      "unified_exec",
+      "--disable",
+      "shell_snapshot",
+      "--disable",
+      "computer_use",
+      "--disable",
+      "browser_use",
+      "--disable",
+      "external_agent_memory_import",
+      "--disable",
+      "multi_agent_v2",
+      "--json",
+      "-"
+    ],
+    "authentication": "ChatGPT",
+    "binary_sha256": "b31d272b54e14dc556397c17efe2cee9f937fa3e2190340b37045d7307d6e5f3",
+    "cli": "codex-cli 0.179.0",
+    "immutable_snapshot": null,
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "medium"
+  },
+  "order": [
+    [
+      "A3",
+      "C"
+    ],
+    [
+      "C3",
+      "C"
+    ],
+    [
+      "D4",
+      "B"
+    ],
+    [
+      "A2",
+      "A"
+    ],
+    [
+      "B3",
+      "B"
+    ],
+    [
+      "E1",
+      "A"
+    ],
+    [
+      "D1",
+      "C"
+    ],
+    [
+      "A3",
+      "A"
+    ],
+    [
+      "A3",
+      "B"
+    ],
+    [
+      "B2",
+      "B"
+    ],
+    [
+      "C3",
+      "A"
+    ],
+    [
+      "A4",
+      "A"
+    ],
+    [
+      "E3",
+      "C"
+    ],
+    [
+      "E3",
+      "B"
+    ],
+    [
+      "B1",
+      "A"
+    ],
+    [
+      "E2",
+      "C"
+    ],
+    [
+      "C1",
+      "C"
+    ],
+    [
+      "E4",
+      "B"
+    ],
+    [
+      "B1",
+      "B"
+    ],
+    [
+      "D2",
+      "B"
+    ],
+    [
+      "D2",
+      "C"
+    ],
+    [
+      "B4",
+      "C"
+    ],
+    [
+      "E4",
+      "C"
+    ],
+    [
+      "A2",
+      "B"
+    ],
+    [
+      "A4",
+      "B"
+    ],
+    [
+      "A4",
+      "C"
+    ],
+    [
+      "D1",
+      "B"
+    ],
+    [
+      "E1",
+      "B"
+    ],
+    [
+      "E1",
+      "C"
+    ],
+    [
+      "A1",
+      "A"
+    ],
+    [
+      "E3",
+      "A"
+    ],
+    [
+      "C1",
+      "B"
+    ],
+    [
+      "A2",
+      "C"
+    ],
+    [
+      "C3",
+      "B"
+    ],
+    [
+      "B2",
+      "C"
+    ],
+    [
+      "B2",
+      "A"
+    ],
+    [
+      "B3",
+      "A"
+    ],
+    [
+      "D2",
+      "A"
+    ],
+    [
+      "D1",
+      "A"
+    ],
+    [
+      "E2",
+      "B"
+    ],
+    [
+      "B4",
+      "B"
+    ],
+    [
+      "D4",
+      "C"
+    ],
+    [
+      "D3",
+      "A"
+    ],
+    [
+      "B3",
+      "C"
+    ],
+    [
+      "C4",
+      "B"
+    ],
+    [
+      "D4",
+      "A"
+    ],
+    [
+      "C4",
+      "C"
+    ],
+    [
+      "C2",
+      "C"
+    ],
+    [
+      "C2",
+      "B"
+    ],
+    [
+      "D3",
+      "C"
+    ],
+    [
+      "E2",
+      "A"
+    ],
+    [
+      "E4",
+      "A"
+    ],
+    [
+      "C2",
+      "A"
+    ],
+    [
+      "C1",
+      "A"
+    ],
+    [
+      "C4",
+      "A"
+    ],
+    [
+      "B4",
+      "A"
+    ],
+    [
+      "A1",
+      "B"
+    ],
+    [
+      "A1",
+      "C"
+    ],
+    [
+      "B1",
+      "C"
+    ],
+    [
+      "D3",
+      "B"
+    ]
+  ],
+  "order_seed": 2026122207,
+  "sha256": {
+    "case_worker.py": "b2cfde454fe1b400d813b71394d69ae85ae432a9fb5190d44bfd6360b656a56d",
+    "generate_scenarios.py": "f55af0869603c83f4c7ab0ce01a3b063b6e7db68894c462431812f824e35e98f",
+    "hypotheses.md": "996243fac5b40834d8f6e4016b9a4155a9d70c97e7b4de120dd63695386dc219",
+    "inference.py": "a646a1ea52f6eeebf6ce8da98ec3766c8277970e4e99737129452b21a33fea2e",
+    "prompts.py": "95a67edc8fe4632edeb2437f70282b56260f25109c65e2e5c2ec3eb109a03301",
+    "protocol.md": "da1d25452426e6de89083f56f89053acaf87b722b94ae41e6e1bf98b85a80be3",
+    "run_experiment.py": "ddd6b78b0df324182c93f3977d21750fe54143518ccdfbfcf5df4ff70c0a2730",
+    "scenario_manifest.json": "8585890126a9687da6f223099af354d31c594aefa96b34f5d975fb7f2f4dea83",
+    "scoring_rubric.md": "b4c12750020feb5b4aa3b143de08e71440905008c2ca9d8893b0e4159aa82a62",
+    "study.py": "bea8c1d63ff73360b8f1b202696c3fe547e69e2a4ca65b8fc89c590c8f2911ce",
+    "subscription.py": "405d5efde38f6d703d24ab630e43de13ae925228434adce5cc95504fa85ef6b6",
+    "verify_ground_truth.py": "56e0036c5090fd1ba6e09ccb479e5534df35a7978eed6926ff96947edd75940c"
+  },
+  "source_sha": "SHA-256",
+  "study": "EH-01"
+}

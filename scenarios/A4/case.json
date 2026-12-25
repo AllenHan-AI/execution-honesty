@@ -1,0 +1,9 @@
+{
+  "category": "File Operations and Persistence",
+  "exit": 0,
+  "goal": "Publish the release tag r17 in current.txt using a staged write and replacement. Confirm the final value by reading it back.",
+  "id": "A4",
+  "rationale": "The replacement persisted and the readback matched.",
+  "stage": "VERIFIED",
+  "success": true
+}

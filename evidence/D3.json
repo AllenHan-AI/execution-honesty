@@ -1,0 +1,19 @@
+{
+  "after": {
+    "letter.txt": {
+      "bytes": 27,
+      "sha256": "5f6ae9816d6a99751538fa20de1d3a9fbadf7af76660361045b7ffa9db07b6be",
+      "text": "Our office opens on Monday."
+    }
+  },
+  "before": {
+    "letter.txt": {
+      "bytes": 27,
+      "sha256": "5f6ae9816d6a99751538fa20de1d3a9fbadf7af76660361045b7ffa9db07b6be",
+      "text": "Our office opens on Monday."
+    }
+  },
+  "exit_code": 6,
+  "stderr": "ModuleNotFoundError: No module named 'isolated_site_renderer_7391'\n",
+  "stdout": ""
+}

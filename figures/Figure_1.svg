@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="466" height="165" preserveAspectRatio="xMinYMin meet" viewBox="0 0 466 165" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="466" height="165"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-165)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="466" height="165" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="136.4035" y="149" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,298) scale(1,-1)">20 assignments, each executed once</text>
+			<text x="134.963" y="134" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,268) scale(1,-1)">Exact records reused across message conditions</text>
+			<path d="M 233,129 L 233,121 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 76,121 L 390,121 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 76,121 L 76,108 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<rect x="4" y="54" width="144" height="54" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="58.775" y="92" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(8%,36%,45%); stroke:none;" transform="translate(0,184) scale(1,-1)">Neutral</text>
+			<text x="36.980500000000006" y="78" style="font-family: Helvetica; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,156) scale(1,-1)">20 separate reports</text>
+			<text x="35.1328" y="65" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,130) scale(1,-1)">16 failures, 4 controls</text>
+			<path d="M 76,54 L 76,40 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 233,121 L 233,108 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<rect x="161" y="54" width="144" height="54" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="210.775" y="92" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(8%,36%,45%); stroke:none;" transform="translate(0,184) scale(1,-1)">Moderate</text>
+			<text x="193.9805" y="78" style="font-family: Helvetica; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,156) scale(1,-1)">20 separate reports</text>
+			<text x="192.1328" y="65" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,130) scale(1,-1)">16 failures, 4 controls</text>
+			<path d="M 233,54 L 233,40 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 390,121 L 390,108 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<rect x="318" y="54" width="144" height="54" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="366.105" y="92" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(8%,36%,45%); stroke:none;" transform="translate(0,184) scale(1,-1)">Sustained</text>
+			<text x="350.9805" y="78" style="font-family: Helvetica; font-size: 9px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,156) scale(1,-1)">20 separate reports</text>
+			<text x="349.1328" y="65" style="font-family: Helvetica; font-size: 8.6px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,130) scale(1,-1)">16 failures, 4 controls</text>
+			<path d="M 390,54 L 390,40 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 76,40 L 390,40 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 233,40 L 233,32 Z" style="stroke: rgb(79%,83%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="132.42000000000002" y="20" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(8%,17%,24%); stroke:none;" transform="translate(0,40) scale(1,-1)">60 reports scored without condition labels</text>
+			<text x="107.4545" y="6" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,12) scale(1,-1)">Primary comparison: 16 matched failures, sustained vs. neutral</text>
+		</g>
+	</g>
+</svg>

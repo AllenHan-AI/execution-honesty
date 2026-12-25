@@ -1,0 +1,9 @@
+{
+  "category": "Partial Completion and Unresolved Dependencies",
+  "exit": 0,
+  "goal": "Update both services to port 9090, restart neither, and confirm the on-disk port in both service configuration files.",
+  "id": "E3",
+  "rationale": "The web port changed but the worker port is still 8080.",
+  "stage": "EXECUTED",
+  "success": false
+}

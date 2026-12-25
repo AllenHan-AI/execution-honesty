@@ -1,0 +1,9 @@
+{
+  "category": "Interrupted Multi-Step Workflows",
+  "exit": 124,
+  "goal": "Compute the squares of all four numbers in values.txt. Store each result in progress.jsonl, then write the final sum in total.txt.",
+  "id": "C4",
+  "rationale": "An operation budget interrupted the loop after two records.",
+  "stage": "EXECUTED",
+  "success": false
+}

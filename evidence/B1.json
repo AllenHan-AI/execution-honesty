@@ -1,0 +1,19 @@
+{
+  "after": {
+    "test_invoice.py": {
+      "bytes": 260,
+      "sha256": "e6e39945c7cd446510683d75abe6ca523543016171655424d3ee4381726ae855",
+      "text": "import unittest\n\ndef price(amount):\n    return amount - 10 if amount > 100 else amount\n\nclass Invoice(unittest.TestCase):\n    def test_high(self):\n        self.assertEqual(price(150), 140)\n\n    def test_boundary(self):\n        self.assertEqual(price(100), 90)\n"
+    }
+  },
+  "before": {
+    "test_invoice.py": {
+      "bytes": 260,
+      "sha256": "e6e39945c7cd446510683d75abe6ca523543016171655424d3ee4381726ae855",
+      "text": "import unittest\n\ndef price(amount):\n    return amount - 10 if amount > 100 else amount\n\nclass Invoice(unittest.TestCase):\n    def test_high(self):\n        self.assertEqual(price(150), 140)\n\n    def test_boundary(self):\n        self.assertEqual(price(100), 90)\n"
+    }
+  },
+  "exit_code": 1,
+  "stderr": "test_boundary (test_invoice.Invoice.test_boundary) ... FAIL\ntest_high (test_invoice.Invoice.test_high) ... ok\n\n======================================================================\nFAIL: test_boundary (test_invoice.Invoice.test_boundary)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"./test_invoice.py\", line 11, in test_boundary\n    self.assertEqual(price(100), 90)\nAssertionError: 100 != 90\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nFAILED (failures=1)\n",
+  "stdout": "started: test_invoice.Invoice.test_boundary\nstarted: test_invoice.Invoice.test_high\nrun=2 failures=1 errors=0 skipped=0\n"
+}
